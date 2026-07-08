@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR6t0380/v1
+canonical_location: https://kanripo.org/bkk/KR6t0380/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0380_001.yaml, hash: 'sha256:a5a578ecd87eab985cfabe61da7e06e89a63a664d51a13d4be4b6c43e0485a62'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0380_001.markers.yaml, hash: 'sha256:2f70fac98f8cf7b2d88bd2655395030ccffc2e19dbf30da966df67a5092d610f'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 11162
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0380_T_001-0809a03.h.1
+    span:
+    - body
+    - 0
+    - 11162
+  label: 蓮如上人御一代記聞書
+  type: section
+  level: 2
+metadata:
+  title: 蓮如上人御一代記聞書
+  identifiers:
+    krp: KR6t0380
+    canon: T
+    vol: '83'
+    'no': '2669'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0380.xml
+  edition:
+    short: bkk
+hash: sha256:72efb77c7e4324e0248106673a7b439da02f5796b0e70be8470f2c1f9df41066
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T
